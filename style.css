@@ -1,0 +1,87 @@
+body {
+  font-family: Roboto;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+/* Flexbox Container Styling */
+.flex-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 200vh;  /* Full viewport height */
+} 
+
+.flex-container > * { 
+  flex: 1;  /* Each child takes equal space */
+}
+
+/* Four Main Sections */
+.one {
+  background-color: #1f2937;
+}
+
+.two {
+  background-color: #ffffff;
+}
+
+.three {
+  background-color: #b0b0c2;
+}
+
+.four {
+  background-color: #ffffff;
+}
+
+.logo {
+  max-width: 15px;
+  border-radius: 50%;
+}
+
+.home-links {
+  gap: 20px;
+}
+/* Navigation Styling */
+nav ul {
+  justify-content: center;
+
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 10;
+  padding: 10;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 15px;
+  transition: all 0.3s ease;  /* Smooth hover effect */
+}
+
+nav a:hover {
+  background-color: #a1ceff;
+  color: rgb(56, 140, 119);
+  border-radius: 10px;
+}
+
+
+/* Footer */
+/* footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  flex: 0 0 auto;  /* Prevents footer from stretching 
+} */
+
+/* About Page Links */
+nav.about-links a {
+  text-decoration: none;
+  color: #552185;
+}
+
+/* Contact Page Links */
+nav.contact-links a {
+  text-decoration: none;
+  color: #552185;
+}
