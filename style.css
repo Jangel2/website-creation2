@@ -4,6 +4,24 @@ body {
   background-color: #f4f4f4;
 }
 
+/* Website Title Styling */
+.website-title {
+  color: white;
+  text-align: left;
+  padding: 20px;
+  margin: 0;  /* Remove default margin so spacing is cleaner */
+}
+
+/* Website Subtitle Styling */
+.website-subtitle {
+  color: white;
+  text-align: left;
+  padding: 0 20px;  /* Add horizontal padding for better spacing */
+  margin: 0;  /* Remove default margin */
+  align-self: center;
+  justify-self: 300px;
+}
+
 /* Flexbox Container Styling */
 .flex-container {
   display: flex;
@@ -18,11 +36,37 @@ body {
 /* Four Main Sections */
 .one {
   background-color: #1f2937;
+  display: flex;
+  align-items: flex-start;  /* Align items to the top */
+  position: relative;  /* Needed for absolute positioning of nav */
+}
+/* Image inside first (header) flexbox styling */
+.header-image {
+  max-width: 350px;
+  display: block;  /* Ensure it behaves like a block element for better layout control */
+  align-self: center;  /* Vertically center the image within the header */
+  margin-left: 20px;  /* Add some space between the image and the left edge */
 }
 
 .two {
   background-color: #ffffff;
+  margin: 10px;
 }
+
+.image-container {
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  gap: 100px; /* Space between images */
+  text-align: justify;
+}
+
+.image-container img {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+}
+
 
 .three {
   background-color: #b0b0c2;
@@ -38,17 +82,18 @@ body {
 }
 
 .home-links {
-  gap: 20px;
+  position: absolute;  /* Take it out of normal flow */
+  left: 50%;  /* Move to 50% of parent width */
+  transform: translateX(-50%);  /* Shift back by 50% of its own width = perfectly centered */
 }
 /* Navigation Styling */
 nav ul {
   justify-content: center;
-
   list-style: none;
   display: flex;
   gap: 30px;
-  margin: 10;
-  padding: 10;
+  margin: 10;  
+  padding: 10;  
 }
 
 nav a {
